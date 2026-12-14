@@ -12,7 +12,8 @@ permissions:
 jobs:
   test:
     name: Tes (Node ${{ matrix.node }})
-    runs-on: ubuntu-latest
+    # ubuntu-24.04 memakai ffmpeg 6.1.1, sama dengan ffmpeg-static yang dipakai saat pengembangan.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy:
       fail-fast: false
