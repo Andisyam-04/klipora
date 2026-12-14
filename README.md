@@ -102,6 +102,9 @@ flowchart LR
 
 **Prasyarat:** [Node.js](https://nodejs.org) 18 atau lebih baru. FFmpeg ikut terpasang otomatis lewat `ffmpeg-static`. Untuk fitur link YouTube, pasang juga [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
+> [!NOTE]
+> **Linux:** binary `ffmpeg-static` untuk Linux tidak menyertakan filter `drawtext` yang dipakai untuk teks & subtitle. Pasang ffmpeg sistem (`sudo apt install ffmpeg`) lalu jalankan dengan `FFMPEG_BIN=/usr/bin/ffmpeg npm start`.
+
 ```bash
 # 1. Klon repo
 git clone https://github.com/Andisyam-04/klipora.git
