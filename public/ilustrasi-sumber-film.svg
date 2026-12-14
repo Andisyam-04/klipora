@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="164" viewBox="0 0 240 164" fill="none">
+  <defs>
+    <linearGradient id="langit" x2=".28" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#527998"/><stop offset="1" stop-color="#d9e8ea"/>
+    </linearGradient>
+    <pattern id="lubang" width="16" height="6" patternUnits="userSpaceOnUse">
+      <rect x="3" y="1" width="7" height="3.5" rx="1" fill="#b4c9d5"/>
+    </pattern>
+    <clipPath id="bingkai"><rect x="11" y="15" width="154" height="78" rx="2"/></clipPath>
+  </defs>
+  <g stroke="#829fb2" opacity=".38">
+    <circle cx="131" cy="82" r="68" stroke-dasharray="2 5"/>
+    <path d="M12 124h17m-8.5-8.5v17m172-107h21m-10.5-5v10"/>
+  </g>
+  <g transform="translate(49 35) rotate(7 80 46)">
+    <rect width="157" height="93" rx="5" fill="#456279" stroke="#92aab8"/>
+    <rect x="8" y="8" width="141" height="77" rx="2" stroke="#bdd0d9" opacity=".45"/>
+  </g>
+  <g transform="translate(26 33) rotate(-8 88 54)">
+    <rect width="176" height="108" rx="5" fill="#263e52" stroke="#9ab4c3"/>
+    <path d="M6 4h164v6H6zm0 94h164v6H6z" fill="url(#lubang)"/>
+    <g clip-path="url(#bingkai)">
+      <path d="M11 15h154v78H11z" fill="url(#langit)"/>
+      <circle cx="121" cy="38" r="12" fill="#ffeac1"/>
+      <path d="m0 79 42-29 17 10 29-24 34 31 16-9 40 27v18H0z" fill="#7e9aaa"/>
+      <path d="m42 50 6 12 11-2-8-4zm46-14-12 22 12-9 6 5 9-4z" fill="#d2dedf"/>
+      <path d="m0 89 33-21 25 7 28-14 40 20 24-10 29 11v21H0z" fill="#506e82"/>
+      <path d="M0 94q25-12 55-9t56 0 66-8v22H0z" fill="#304e64"/>
+      <path d="M20 24h9m-9 0v7m137 52h-9m9 0v-7" stroke="#f1f3ea" opacity=".8"/>
+    </g>
+  </g>
+</svg>

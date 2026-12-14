@@ -1,0 +1,38 @@
+# Dependensi (pasang ulang dengan `npm install`)
+node_modules/
+
+# Rahasia & konfigurasi lokal — JANGAN di-commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Data runtime: akun pengguna, sesi, proyek, video hasil render & unggahan
+data/
+
+# Cache yang dibuat otomatis
+assets/music/cache/
+
+# Log & file sementara
+*.log
+npm-debug.log*
+*.tmp
+tmp/
+.cache/
+coverage/
+
+# Media hasil/uji coba lokal
+*.mp4
+*.mov
+*.webm
+*.m4a
+*.wav
+
+# Sistem & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/

@@ -1,0 +1,45 @@
+{
+    "name": "klipora",
+    "version": "1.0.0",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "seed": "node src/seed.js",
+        "test": "node --test test/"
+    },
+    "keywords": [
+        "video",
+        "ai-agents",
+        "ffmpeg",
+        "subtitle",
+        "youtube",
+        "shorts",
+        "reels",
+        "tiktok",
+        "9x16"
+    ],
+    "author": "Andisyam-04",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Andisyam-04/klipora.git"
+    },
+    "homepage": "https://github.com/Andisyam-04/klipora#readme",
+    "bugs": {
+        "url": "https://github.com/Andisyam-04/klipora/issues"
+    },
+    "description": "Klipora - tim agen AI di kantor virtual yang memotong video panjang atau link YouTube menjadi klip 9:16 bersubtitle, serta membuat video dari foto produk dan template.",
+    "dependencies": {
+        "dotenv": "^18.0.9",
+        "express": "^4.22.3",
+        "ffmpeg-static": "^5.3.0",
+        "ffprobe-static": "^3.1.0",
+        "msedge-tts": "^2.1.1",
+        "multer": "^1.4.4",
+        "sharp": "^0.35.5",
+        "three": "^0.170.0"
+    },
+    "engines": {
+        "node": ">=18"
+    }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="164" viewBox="0 0 240 164" fill="none">
+  <defs>
+    <linearGradient id="kertas" x2=".85" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b6cedb"/><stop offset="1" stop-color="#789fb3"/>
+    </linearGradient>
+    <pattern id="arsir" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="m0 5 5-5" stroke="#a7c3d1" stroke-width=".8"/>
+    </pattern>
+  </defs>
+  <g stroke="#789fb3">
+    <circle cx="121" cy="82" r="67" stroke-dasharray="2 5" opacity=".5"/>
+    <ellipse cx="121" cy="82" rx="94" ry="31" transform="rotate(-18 121 82)" opacity=".4"/>
+    <path d="M26 40h14m-7-7v14m160 72h17m-8.5-4v8" opacity=".5"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="m83 34 105 53-104 55z" fill="#456e86" stroke="#789fb3"/>
+    <path d="m83 34 105 53-104 55z" fill="url(#arsir)"/>
+    <path d="m72 25 106 54-103 55z" fill="url(#kertas)" stroke="#96b6c7"/>
+    <path d="m72 25 46 62 60-8z" fill="#b6cedb"/>
+    <path d="m72 25 46 62-43 47z" fill="#668fa6"/>
+    <path d="m75 134 43-47 60-8z" fill="#567f97"/>
+    <path d="m72 25 46 62 60-8" stroke="#d5e6ec" stroke-opacity=".8"/>
+  </g>
+  <path d="M31 108c4 11 31 12 60 8" stroke="#85a9bc" stroke-linecap="round"/>
+  <circle cx="191" cy="44" r="3" fill="#85a9bc"/>
+</svg>
